@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "tutorialmod:dead_mycelium",
+          "weight": 7.0
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tutorialmod:rhyolite",
+          "weight": 3.0
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}
